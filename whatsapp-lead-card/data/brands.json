@@ -1,0 +1,26 @@
+[
+  {
+    "tenantId": "demo",
+    "key": "kinga_kulture",
+    "brand": "Kinga Kulture",
+    "colors": {
+      "primary": "#ff0000",
+      "text": "#000000",
+      "accent": "#00ff00"
+    },
+    "heroUrl": "/uploads/hair.jpg",
+    "logoUrl": "/uploads/logo.png"
+  },
+  {
+    "tenantId": "demo",
+    "key": "drive_auto",
+    "brand": "Drive Auto",
+    "colors": {
+      "primary": "#0000ff",
+      "text": "#000000",
+      "accent": "#ff9900"
+    },
+    "heroUrl": "/uploads/car.jpg",
+    "logoUrl": "/uploads/car-logo.png"
+  }
+]

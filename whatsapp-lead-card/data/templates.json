@@ -1,0 +1,16 @@
+[
+  {
+    "tenantId": null,
+    "verticalKey": "hair_salon",
+    "name": "default_optin",
+    "type": "optin",
+    "body": "Hi {{name}}, thanks for your interest in our hair salon!"
+  },
+  {
+    "tenantId": null,
+    "verticalKey": "car_sales",
+    "name": "default_optin",
+    "type": "optin",
+    "body": "Hi {{name}}, let's talk about a new car."
+  }
+]
